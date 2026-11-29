@@ -1,8 +1,8 @@
 # NusaStat — Statistik Indonesia 2024
 
 [![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun rank](https://make.fun/badge/slow-respon/best-national-statistics-site-20261126/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun reward](https://make.fun/badge/slow-respon/best-national-statistics-site-20261126/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 Situs statistik nasional Indonesia: penduduk, ekonomi, pekerjaan, kemiskinan,
 dan pembangunan manusia — setiap angka beserta sumber dan tahunnya.
